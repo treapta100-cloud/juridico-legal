@@ -22,7 +22,7 @@
 <body>
 
 <h1>Politică de Confidențialitate</h1>
-<p class="updated">Ultima actualizare: 17 noiembrie 2026 &mdash; în vigoare de la această dată. Actualizarea completează descrierea măsurilor de securitate (copii de siguranță criptate, punctul 4.5 și secțiunea 10), fără date noi, furnizori noi sau scopuri noi de prelucrare.</p>
+<p class="updated">Ultima actualizare: 1 decembrie 2026 &mdash; în vigoare de la această dată. Actualizarea descrie autentificarea opțională cu Google și, pe iPhone, cu Apple: datele primite de la acești furnizori (punctul 2.1), temeiul prelucrării (secțiunea 3), rolul lor (secțiunea 5), durata păstrării (secțiunea 8) și revocarea accesului la ștergerea contului (secțiunea 9). Se adaugă și înregistrarea datei și a versiunii Termenilor și Condițiilor acceptate la crearea contului.</p>
 
 <p>Această Politică de Confidențialitate descrie modul în care aplicația <strong>Juridico</strong> („Aplicația", „noi") colectează, utilizează, stochează și protejează datele dumneavoastră cu caracter personal, în conformitate cu Regulamentul (UE) 2016/679 (GDPR) și legislația română aplicabilă.</p>
 
@@ -35,7 +35,7 @@
 <div class="box-green">
   <strong>Nu colectăm date despre comportamentul dumneavoastră în Aplicație.</strong><br/>
   Juridico <strong>în prezent nu utilizează și nu are intenția de a introduce</strong> instrumente de analiză a comportamentului în aplicație (analytics, tracking, heatmaps, înregistrare sesiuni sau orice altă formă de monitorizare a modului în care folosiți Aplicația). Nu există SDK-uri de tip Firebase Analytics, Mixpanel, Amplitude sau similare integrate în Aplicație. Dacă aceasta se schimbă, veți fi notificați cu cel puțin 30 de zile înainte.<br/><br/>
-  Singurele date stocate sunt cele pe care dumneavoastră le introduceți în mod explicit (dosare, termene, clienți), necesare exclusiv pentru funcționarea serviciului pe care îl solicitați.
+  Singurele date stocate sunt cele pe care dumneavoastră le introduceți în mod explicit (dosare, termene, clienți) și cele pe care le primim, la alegerea dumneavoastră, de la Google sau Apple atunci când vă autentificați prin aceste servicii (punctul 2.1), necesare exclusiv pentru funcționarea serviciului pe care îl solicitați.
 </div>
 
 <h3>2.1 Date furnizate direct de dumneavoastră</h3>
@@ -49,6 +49,16 @@
     <td>Date de cont</td>
     <td>Adresă e-mail, parolă (stocată criptat), nume</td>
     <td>Autentificare și identificare</td>
+  </tr>
+  <tr>
+    <td>Date primite de la Google sau Apple (numai dacă alegeți „Continuă cu Google” sau „Continuă cu Apple”)</td>
+    <td>Identificatorul contului dumneavoastră la furnizor, adresa de e-mail (la Apple poate fi o adresă de redirecționare, dacă alegeți „Ascunde adresa de e-mail”), numele și, la Google, linkul către fotografia de profil (nu este afișată și nu este folosită în Aplicație). Nu primim și nu stocăm parola contului dumneavoastră Google sau Apple.</td>
+    <td>Crearea contului și autentificarea, fără o parolă separată pentru Aplicație</td>
+  </tr>
+  <tr>
+    <td>Acceptarea Termenilor</td>
+    <td>Data și versiunea Termenilor și Condițiilor acceptate la crearea contului</td>
+    <td>Dovada acceptării Termenilor</td>
   </tr>
   <tr>
     <td>Date de profil (opționale)</td>
@@ -123,6 +133,14 @@
     <td>Executarea contractului (Art. 6 alin. 1 lit. b)</td>
   </tr>
   <tr>
+    <td>Crearea contului și autentificarea cu Google sau Apple</td>
+    <td>Executarea contractului (Art. 6 alin. 1 lit. b) — metodă opțională, folosită numai la alegerea utilizatorului</td>
+  </tr>
+  <tr>
+    <td>Înregistrarea datei și a versiunii Termenilor acceptați</td>
+    <td>Interesul legitim al operatorului (Art. 6 alin. 1 lit. f) — dovada încheierii contractului</td>
+  </tr>
+  <tr>
     <td>Date de profil și date cabinet (inclusiv logo) pentru rapoartele PDF</td>
     <td>Executarea contractului (Art. 6 alin. 1 lit. b) — furnizate opțional, la alegerea utilizatorului</td>
   </tr>
@@ -160,7 +178,7 @@
 <p><strong>4.1.</strong> Datele dumneavoastră (inclusiv logo-ul cabinetului, dacă îl încărcați) sunt stocate pe serverele <strong>Supabase</strong> (supabase.com), un furnizor de infrastructură cloud cu sediul în SUA, care prelucrează datele în conformitate cu GDPR prin mecanisme de transfer adecvate (Clauze Contractuale Standard — SCC) pentru eventualul acces din afara SEE.</p>
 <p><strong>4.2.</strong> Serverele Supabase utilizate sunt localizate în <strong>regiunea EU West (Irlanda)</strong>.</p>
 <p><strong>4.3.</strong> Datele sunt criptate în tranzit (TLS 1.2+) și în repaus (AES-256).</p>
-<p><strong>4.4.</strong> Parolele sunt stocate exclusiv sub formă de hash criptografic (bcrypt) și nu pot fi recuperate de operator.</p>
+<p><strong>4.4.</strong> Parolele sunt stocate exclusiv sub formă de hash criptografic (bcrypt) și nu pot fi recuperate de operator. Dacă vă creați contul cu Google sau cu Apple, nu primim și nu stocăm parola contului respectiv; autentificarea este confirmată de furnizor.</p>
 <p><strong>4.5.</strong> Pentru a putea restabili datele în caz de incident tehnic (art. 32 alin. 1 lit. c GDPR), operatorul realizează zilnic copii de siguranță ale bazei de date, criptate (AES-256), păstrate pe echipamente proprii aflate în România. Copiile sunt folosite exclusiv pentru restaurare, nu sunt transmise niciunui terț și sunt șterse automat după cel mult 30 de zile, inclusiv în ceea ce privește datele conturilor șterse între timp.</p>
 
 <h2>5. Partajarea Datelor cu Terți</h2>
@@ -181,7 +199,7 @@
   <tr>
     <td>Railway (SUA)</td>
     <td>Server backend: sincronizare dosare (portal.just.ro), due diligence, import OCR, căutare în Legislație, verificarea abonamentului, ștergerea contului</td>
-    <td>Număr dosar, CUI și denumirea entității căutate; imaginea trimisă pentru OCR (transmisă mai departe la xAI, nestocată); textul căutării din Legislație; identificatorul contului, pentru verificarea abonamentului și ștergerea contului</td>
+    <td>Număr dosar, CUI și denumirea entității căutate; imaginea trimisă pentru OCR (transmisă mai departe la xAI, nestocată); textul căutării din Legislație; identificatorul contului, pentru verificarea abonamentului și ștergerea contului; la ștergerea unui cont creat cu Apple, codul de confirmare primit de la Apple (folosit o singură dată, nestocat)</td>
     <td>Clauze Contractuale Standard (SCC)</td>
   </tr>
   <tr>
@@ -206,6 +224,18 @@
     <td>Apple / App Store (StoreKit)</td>
     <td>Procesarea plăților (iOS)</td>
     <td>Date de plată (gestionate exclusiv de Apple)</td>
+    <td>Decizie de adecvare / SCC Apple</td>
+  </tr>
+  <tr>
+    <td>Google (autentificare)</td>
+    <td>Confirmarea identității la „Continuă cu Google”</td>
+    <td>Către Google se transmite doar cererea de autentificare (identificatorul Aplicației). De la Google primim datele descrise la punctul 2.1.</td>
+    <td>Decizia de adecvare UE–SUA (Data Privacy Framework) — Google LLC este certificat</td>
+  </tr>
+  <tr>
+    <td>Apple (autentificare, iOS)</td>
+    <td>Confirmarea identității la „Continuă cu Apple”; revocarea autorizării la ștergerea contului</td>
+    <td>Către Apple se transmit cererea de autentificare și, la ștergerea contului, cererea de revocare a autorizării. De la Apple primim datele descrise la punctul 2.1.</td>
     <td>Decizie de adecvare / SCC Apple</td>
   </tr>
   <tr>
@@ -287,6 +317,7 @@
 <h2>8. Durata Retenției Datelor</h2>
 <ul>
   <li><strong>Date de cont activ:</strong> pe durata existenței contului</li>
+  <li><strong>Date primite de la Google sau Apple și dovada acceptării Termenilor:</strong> pe durata existenței contului</li>
   <li><strong>Logo-ul cabinetului:</strong> până la eliminarea lui din Profil sau până la ștergerea contului (la ștergerea contului, fișierul este șters imediat)</li>
   <li><strong>Date după ștergerea contului:</strong> eliminate în termen de 30 de zile, cu excepția datelor necesare îndeplinirii obligațiilor legale (max. 5 ani)</li>
   <li><strong>Log-uri tehnice:</strong> nu conțin denumirile entităților căutate în modulul de due diligence; se rețin maximum 90 de zile</li>
@@ -309,7 +340,7 @@
   <li><strong>Dreptul de a depune plângere</strong> — la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP), www.dataprotection.ro</li>
 </ul>
 <p>Răspundem solicitărilor în termen de maximum 30 de zile calendaristice.</p>
-<p><strong>Ștergerea contului direct din Aplicație.</strong> Vă puteți șterge oricând contul din <strong>Profil → Șterge contul</strong>, fără a ne contacta. Ștergerea elimină contul și datele asociate (dosare, termene, clienți, facturi, date cabinet și logo), în condițiile descrise la secțiunea 8. Ștergerea contului nu anulează un abonament activ: acesta se anulează separat, din Google Play sau App Store.</p>
+<p><strong>Ștergerea contului direct din Aplicație.</strong> Vă puteți șterge oricând contul din <strong>Profil → Șterge contul</strong>, fără a ne contacta. Ștergerea elimină contul și datele asociate (dosare, termene, clienți, facturi, date cabinet și logo), în condițiile descrise la secțiunea 8. Ștergerea contului nu anulează un abonament activ: acesta se anulează separat, din Google Play sau App Store. Dacă v-ați creat contul cu Apple, la ștergere vi se cere să confirmați încă o dată cu Apple, iar noi solicităm Apple revocarea autorizării acordate Aplicației. Dacă v-ați creat contul cu Google, puteți retrage oricând accesul Aplicației din setările de securitate ale contului dumneavoastră Google.</p>
 
 <h2>10. Securitatea Datelor</h2>
 <p>Aplicăm măsuri tehnice și organizatorice adecvate pentru protejarea datelor, inclusiv:</p>
